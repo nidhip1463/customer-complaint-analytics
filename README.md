@@ -1,4 +1,11 @@
 # Customer Complaint Analytics
+## 📊 Power BI Dashboard
+
+The project includes an interactive Power BI dashboard
+analyzing customer complaints across different dimensions.
+
+- [View Dashboard (PDF)](dashboard/Credit_Card_Complaint_Analysis.pdf)
+- [Download Power BI File (.pbix)](dashboard/Credit_Card_Complaint_Analysis.pbix)
 
 ## Project Overview
 
